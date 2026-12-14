@@ -182,7 +182,11 @@ central.json
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,node,visualstudiocode
-config.bat
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
